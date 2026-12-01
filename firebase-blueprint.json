@@ -1,0 +1,263 @@
+{
+  "entities": {
+    "UserPublicProfile": {
+      "title": "UserPublicProfile",
+      "description": "Publicly readable non-PII user display profile under /users/{userId}/public/profile",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "role": {
+          "type": "string",
+          "enum": ["client", "inspector", "admin"]
+        },
+        "appSource": {
+          "type": "string",
+          "enum": ["ohseyokr_web", "inspector_portal", "flutter_android16"]
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "displayName", "role", "appSource", "updatedAt"]
+    },
+    "UserPrivateInfo": {
+      "title": "UserPrivateInfo",
+      "description": "Strictly isolated PII record under /users/{userId}/private/info",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160
+        },
+        "phone": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "authProvider": {
+          "type": "string",
+          "enum": ["google.com", "password"]
+        },
+        "lastLoginAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "email", "authProvider", "lastLoginAt", "updatedAt"]
+    },
+    "AiChatEntry": {
+      "title": "AiChatEntry",
+      "description": "Server-proxied Gemini interaction persisted under /users/{userId}/ai_chats/{chatId}",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "reportId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "prompt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "response": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 12000
+        },
+        "model": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "appSource": {
+          "type": "string",
+          "enum": ["ohseyokr_web", "inspector_portal", "flutter_android16"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "prompt", "response", "model", "appSource", "createdAt", "updatedAt"]
+    },
+    "TrafficEvent": {
+      "title": "TrafficEvent",
+      "description": "Unified cross-app traffic, login, signup, and behavior telemetry event in /traffic_events/{eventId}",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "actorEmail": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160
+        },
+        "eventName": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80,
+          "pattern": "^[a-z0-9_]+$"
+        },
+        "appSource": {
+          "type": "string",
+          "enum": ["ohseyokr_web", "inspector_portal", "flutter_android16"]
+        },
+        "sessionId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        },
+        "reportId": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "metadataSummary": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "actorEmail", "eventName", "appSource", "sessionId", "path", "createdAt"]
+    },
+    "SyncedReportSummary": {
+      "title": "SyncedReportSummary",
+      "description": "Real-time Firestore report status mirror under /synced_reports/{reportId}",
+      "type": "object",
+      "properties": {
+        "reportId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "reportCode": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 64
+        },
+        "serviceId": {
+          "type": "string",
+          "enum": ["general", "vacancy", "moveout", "supervision", "urgent", "regular"]
+        },
+        "serviceTitle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "status": {
+          "type": "string",
+          "enum": ["draft", "pending_manager", "revision_requested", "pending_client", "approved"]
+        },
+        "ownerUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "inspectorUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "overallSummary": {
+          "type": "string",
+          "maxLength": 4000
+        },
+        "updatedByUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "reportId",
+        "reportCode",
+        "serviceId",
+        "serviceTitle",
+        "status",
+        "ownerUid",
+        "inspectorUid",
+        "updatedByUid",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/public/profile": {
+      "schema": { "$ref": "#/entities/UserPublicProfile" },
+      "description": "Public display profile for authenticated users without PII."
+    },
+    "/users/{userId}/private/info": {
+      "schema": { "$ref": "#/entities/UserPrivateInfo" },
+      "description": "Private PII record isolated to owner and admin."
+    },
+    "/users/{userId}/ai_chats/{chatId}": {
+      "schema": { "$ref": "#/entities/AiChatEntry" },
+      "description": "Per-user Gemini AI assistant history synchronized across ohseyokr.com and inspector portal."
+    },
+    "/traffic_events/{eventId}": {
+      "schema": { "$ref": "#/entities/TrafficEvent" },
+      "description": "Cross-app login, signup, page_view, Meet, report, and AI usage telemetry."
+    },
+    "/synced_reports/{reportId}": {
+      "schema": { "$ref": "#/entities/SyncedReportSummary" },
+      "description": "Real-time Firestore report mirror enabling live onSnapshot updates."
+    }
+  }
+}

@@ -1,0 +1,1634 @@
+{
+  "users": [
+    {
+      "uid": "local_staff1",
+      "username": "staff1",
+      "password": "11111",
+      "role": "inspector",
+      "roleLabel": "하우스인스펙터",
+      "displayName": "김현장 인스펙터 (staff1)",
+      "boundGmail": "wuaera@gmail.com",
+      "phone": "010-2000-0001",
+      "inspectorCode": "INSP-20261201-STF1",
+      "workDistricts": [
+        "경기 성남시 분당구 판교동",
+        "인천 서구 청라1동",
+        "서울 강서구 마곡동"
+      ]
+    },
+    {
+      "uid": "local_manager1",
+      "username": "manager1",
+      "password": "11111",
+      "role": "admin",
+      "roleLabel": "웹앱관리자",
+      "displayName": "박총괄 관리자 (manager1)",
+      "boundGmail": "uofficekr@gmail.com",
+      "phone": "010-3000-0001"
+    },
+    {
+      "uid": "local_user1",
+      "username": "user1",
+      "password": "11111",
+      "role": "client",
+      "roleLabel": "의뢰인 (주택소유주)",
+      "displayName": "이소유 의뢰인 (user1)",
+      "boundGmail": "a4uprint@gmail.com",
+      "phone": "010-1000-0001"
+    }
+  ],
+  "meetEvents": [
+    {
+      "id": "meet_01",
+      "eventCode": "MEET-20261125-01",
+      "reportId": "rpt_ex_general",
+      "serviceId": "general",
+      "title": "[Google Meet] 인천 청라 오피스텔 일반 상태 점검 사전 상담",
+      "clientName": "이소유 의뢰인 (user1)",
+      "clientEmail": "a4uprint@gmail.com",
+      "inspectorName": "김현장 인스펙터 (staff1)",
+      "inspectorEmail": "wuaera@gmail.com",
+      "managerEmail": "uofficekr@gmail.com",
+      "propertyAddress": "인천 서구 청라라임로 85, 청라○○오피스텔 101동 1402호",
+      "startTime": "2026-11-24T10:00:00+09:00",
+      "endTime": "2026-11-24T10:30:00+09:00",
+      "meetUri": "https://meet.google.com/ohs-gen1-2026",
+      "source": "ohseyokr_sync",
+      "status": "completed",
+      "summaryNote": "해외 체류 의뢰인과 주방 싱크대 하부 및 욕실 누수 여부 중점 점검 합의."
+    },
+    {
+      "id": "meet_02",
+      "eventCode": "MEET-20261126-02",
+      "reportId": "rpt_ex_vacancy",
+      "serviceId": "vacancy",
+      "title": "[Google Meet] 경기 판교 공실 점검(환기·통수) 화상 브리핑",
+      "clientName": "이소유 의뢰인 (user1)",
+      "clientEmail": "a4uprint@gmail.com",
+      "inspectorName": "김현장 인스펙터 (staff1)",
+      "inspectorEmail": "wuaera@gmail.com",
+      "managerEmail": "uofficekr@gmail.com",
+      "propertyAddress": "경기 성남시 분당구 판교역로 146, 판교○○오피스텔 805호",
+      "startTime": "2026-11-25T15:00:00+09:00",
+      "endTime": "2026-11-25T15:25:00+09:00",
+      "meetUri": "https://meet.google.com/ohs-vac2-2026",
+      "source": "ohseyokr_sync",
+      "status": "completed",
+      "summaryNote": "20분 이상 전 창호 환기 및 우편함 고지서 수거 요청 확인."
+    },
+    {
+      "id": "meet_03",
+      "eventCode": "MEET-20261128-03",
+      "reportId": "rpt_ex_moveout",
+      "serviceId": "moveout",
+      "title": "[Google Meet] 서울 마곡 아파트 퇴실 정산 및 계량기 확인 상담",
+      "clientName": "이소유 의뢰인 (user1)",
+      "clientEmail": "a4uprint@gmail.com",
+      "inspectorName": "김현장 인스펙터 (staff1)",
+      "inspectorEmail": "wuaera@gmail.com",
+      "managerEmail": "uofficekr@gmail.com",
+      "propertyAddress": "서울 강서구 마곡중앙로 161, 마곡○○아파트 102동 1204호",
+      "startTime": "2026-11-27T11:00:00+09:00",
+      "endTime": "2026-11-27T11:30:00+09:00",
+      "meetUri": "https://meet.google.com/ohs-mov3-2026",
+      "source": "ohseyokr_sync",
+      "status": "completed",
+      "summaryNote": "임차인 퇴실 직후 입회하여 계량기 촬영 및 원상복구 대조 요청."
+    },
+    {
+      "id": "meet_04",
+      "eventCode": "MEET-20261129-04",
+      "reportId": "rpt_ex_supervision",
+      "serviceId": "supervision",
+      "title": "[Google Meet] 입주청소·도어락 교체 업체 현장 감독 입회 협의",
+      "clientName": "이소유 의뢰인 (user1)",
+      "clientEmail": "a4uprint@gmail.com",
+      "inspectorName": "김현장 인스펙터 (staff1)",
+      "inspectorEmail": "wuaera@gmail.com",
+      "managerEmail": "uofficekr@gmail.com",
+      "propertyAddress": "경기 수원시 영통구 광교중앙로 145, 광교○○아파트 203동 901호",
+      "startTime": "2026-11-28T14:00:00+09:00",
+      "endTime": "2026-11-28T14:30:00+09:00",
+      "meetUri": "https://meet.google.com/ohs-sup4-2026",
+      "source": "ohseyokr_sync",
+      "status": "completed",
+      "summaryNote": "열쇠 전달 방법 및 청소 완료 후 최종 시건 영상 촬영 범위 확정."
+    },
+    {
+      "id": "meet_05",
+      "eventCode": "MEET-20261201-05",
+      "reportId": "rpt_ex_urgent",
+      "serviceId": "urgent",
+      "title": "[Google Meet] 보일러 분배기 누수 긴급 확인 및 수리 연계 상담",
+      "clientName": "이소유 의뢰인 (user1)",
+      "clientEmail": "a4uprint@gmail.com",
+      "inspectorName": "김현장 인스펙터 (staff1)",
+      "inspectorEmail": "wuaera@gmail.com",
+      "managerEmail": "uofficekr@gmail.com",
+      "propertyAddress": "서울 송파구 위례성대로 98, 위례○○아파트 301동 604호",
+      "startTime": "2026-12-01T09:30:00+09:00",
+      "endTime": "2026-12-01T09:50:00+09:00",
+      "meetUri": "https://meet.google.com/ohs-urg5-2026",
+      "source": "ohseyokr_sync",
+      "status": "scheduled",
+      "summaryNote": "관리사무소 긴급 신고 접수 후 48시간 이내 현장 출동 및 견적 연계 진행."
+    },
+    {
+      "id": "meet_06",
+      "eventCode": "MEET-20261201-06",
+      "reportId": "rpt_ex_regular",
+      "serviceId": "regular",
+      "title": "[Google Meet] 12월 정기 점검 및 매물 기록 촬영 일정 확정",
+      "clientName": "이소유 의뢰인 (user1)",
+      "clientEmail": "a4uprint@gmail.com",
+      "inspectorName": "김현장 인스펙터 (staff1)",
+      "inspectorEmail": "wuaera@gmail.com",
+      "managerEmail": "uofficekr@gmail.com",
+      "propertyAddress": "경기 하남시 미사강변중앙로 180, 미사○○아파트 105동 1802호",
+      "startTime": "2026-12-01T16:00:00+09:00",
+      "endTime": "2026-12-01T16:20:00+09:00",
+      "meetUri": "https://meet.google.com/ohs-reg6-2026",
+      "source": "ohseyokr_sync",
+      "status": "scheduled",
+      "summaryNote": "전월(11월) 대비 결로 변화 확인 및 임대 홍보용 광각 사진 촬영 합의."
+    }
+  ],
+  "reports": [
+    {
+      "id": "rpt_ex_general",
+      "reportCode": "OHS-20261125-GEN01",
+      "serviceId": "general",
+      "serviceTitle": "01 · 일반 상태 점검",
+      "isExample": true,
+      "propertyAddress": "인천 서구 청라라임로 85, 청라○○오피스텔",
+      "propertyType": "오피스텔",
+      "unitNumber": "101동 1402호",
+      "scheduledDate": "2026-11-25 14:00",
+      "visitedAt": "2026-11-25T14:02:00+09:00",
+      "clientUsername": "user1",
+      "clientName": "이소유 의뢰인 (user1)",
+      "clientGmail": "a4uprint@gmail.com",
+      "inspectorUsername": "staff1",
+      "inspectorName": "김현장 인스펙터 (staff1)",
+      "inspectorGmail": "wuaera@gmail.com",
+      "managerUsername": "manager1",
+      "managerName": "박총괄 관리자 (manager1)",
+      "managerGmail": "uofficekr@gmail.com",
+      "linkedMeetEventId": "meet_01",
+      "linkedMeetSummary": "2026-11-24 Google Meet 화상 상담 완료 (7개 구역 및 주방 하부 점검 요청)",
+      "linkedMeetUri": "https://meet.google.com/ohs-gen1-2026",
+      "thirdPartyContacts": [
+        {
+          "id": "tpc_gen_1",
+          "partyType": "관리사무소",
+          "contactName": "김시설 주임",
+          "contactPhone": "032-555-1200",
+          "contactMethod": "전화",
+          "contactedAt": "2026-11-25T10:15:00+09:00",
+          "contactResult": "통화완료",
+          "appointmentConfirmed": true,
+          "appointmentDateTime": "2026-11-25 13:50",
+          "meetingLocation": "청라○○오피스텔 1층 통합 관리사무소 출입 데스크",
+          "accessInstructions": "방문증 수령 및 지하주차장 입차 등록, 세대 임시 비밀번호 확인 완료",
+          "memo": "최근 오피스텔 급수 배관 정기점검 이력 특이사항 없음 확인"
+        },
+        {
+          "id": "tpc_gen_2",
+          "partyType": "공인중개사",
+          "contactName": "정파트너 대표 (청라센트럴부동산)",
+          "contactPhone": "010-4412-8890",
+          "contactMethod": "문자/카카오톡",
+          "contactedAt": "2026-11-25T11:00:00+09:00",
+          "contactResult": "통화완료",
+          "appointmentConfirmed": true,
+          "appointmentDateTime": "2026-11-25 14:00",
+          "meetingLocation": "청라○○오피스텔 101동 1층 공동현관 로비 앞",
+          "accessInstructions": "예비 카드키 1매 현장 수령 및 점검 종료 후 부동산 우편함 반납 약속",
+          "memo": "임대 문의 내방객 특이사항 공유받음"
+        }
+      ],
+      "mediaRecords": [
+        {
+          "id": "med_1796125767920",
+          "type": "photo",
+          "zone": "거실·창호",
+          "title": "거실 천장에 누수",
+          "url": "/uploads/1796125767844_e7d97466.png",
+          "mimeType": "image/png",
+          "capturedAt": "2026-12-01T11:49:27.920Z",
+          "capturedBy": "staff1 (wuaera@gmail.com)",
+          "note": "거실 천장에 누수"
+        },
+        {
+          "id": "med_1796125703330",
+          "type": "photo",
+          "zone": "거실·창호",
+          "title": "ohseyokr 주텍 실내01.png",
+          "url": "/uploads/1796125703250_6f02fdac.png",
+          "mimeType": "image/png",
+          "capturedAt": "2026-12-01T11:48:23.330Z",
+          "capturedBy": "staff1 (wuaera@gmail.com)",
+          "note": "현장 촬영 미디어 파일 업로드 및 메모 저장"
+        },
+        {
+          "id": "med_gen_1",
+          "type": "photo",
+          "zone": "주방 · 싱크대 하부",
+          "title": "싱크대 하부 배수 트랩 습기 흔적 근접 촬영",
+          "url": "/src/assets/images/insp_general_kitchen_1796124806610.jpg",
+          "mimeType": "image/jpeg",
+          "capturedAt": "2026-11-25T14:22:00+09:00",
+          "capturedBy": "staff1 (wuaera@gmail.com)",
+          "note": "배수 트랩 하단 목재 바닥판에 과거 습기 얼룩 및 미세 물방울 1건 확인. 실리콘 및 패킹 점검 권장."
+        },
+        {
+          "id": "med_gen_2",
+          "type": "smart_glasses_video",
+          "zone": "전 구역 1인칭 동선",
+          "title": "스마트안경 7개 구역 순회 브리핑 영상",
+          "url": "/sample-video/smart-glasses-general",
+          "mimeType": "video/mp4",
+          "durationSec": 285,
+          "capturedAt": "2026-11-25T14:40:00+09:00",
+          "capturedBy": "staff1 (wuaera@gmail.com)",
+          "note": "현관 도어락 → 거실 창호 → 분전함 → 욕실 수압 → 주방 하부까지 4분 45초 연속 1인칭 촬영 완료."
+        }
+      ],
+      "checklist": [
+        {
+          "id": "chk_g1",
+          "zone": "현관 및 출입문",
+          "itemLabel": "디지털 도어락·복도 관리 상태",
+          "status": "ok",
+          "statusText": "특이사항 없음",
+          "inspectorNote": "도어락 정상 작동, 비밀번호 오류 없음"
+        },
+        {
+          "id": "chk_g2",
+          "zone": "창문 및 창호",
+          "itemLabel": "개폐·밀폐 및 결로 흔적",
+          "status": "ok",
+          "statusText": "특이사항 없음",
+          "inspectorNote": "이중창 밀폐 양호, 결로 없음"
+        },
+        {
+          "id": "chk_g3",
+          "zone": "전기 및 조명",
+          "itemLabel": "콘센트·조명 점등 및 분전함",
+          "status": "ok",
+          "statusText": "특이사항 없음",
+          "inspectorNote": "누전차단기 정상, 전등 모두 점등"
+        },
+        {
+          "id": "chk_g4",
+          "zone": "수도 및 배수",
+          "itemLabel": "수압 및 배수 흐름",
+          "status": "ok",
+          "statusText": "특이사항 없음",
+          "inspectorNote": "냉온수 수압 정상"
+        },
+        {
+          "id": "chk_g5",
+          "zone": "욕실",
+          "itemLabel": "위생도기·환풍기·실리콘",
+          "status": "ok",
+          "statusText": "특이사항 없음",
+          "inspectorNote": "환풍기 소음 정상, 배수 양호"
+        },
+        {
+          "id": "chk_g6",
+          "zone": "주방",
+          "itemLabel": "싱크대 하부 배관 및 수전",
+          "status": "attention",
+          "statusText": "확인 필요 (습기 흔적)",
+          "inspectorNote": "싱크대 하부 배수관 연결부 미세 습기 흔적 확인"
+        },
+        {
+          "id": "chk_g7",
+          "zone": "벽면 및 천장",
+          "itemLabel": "도배 들뜸 및 바닥 마루",
+          "status": "ok",
+          "statusText": "특이사항 없음",
+          "inspectorNote": "누수 얼룩 및 들뜸 없음"
+        }
+      ],
+      "serviceSpecificData": {
+        "indoorTempHumidity": "21.4°C / 47%",
+        "doorlockBattery": "정상 작동 (잔량 85%)",
+        "smartGlassesClipId": "SG_20261125_GEN1402.mp4 (04:45)"
+      },
+      "overallSummary": "인천 청라 ○○오피스텔 101동 1402호 7개 기본 구역 점검 결과, 전반적인 호실 컨디션은 양호합니다. 단, 주방 싱크대 하부 배수관 연결 부위 바닥판에서 습기 흔적이 발견되었습니다.",
+      "recommendedActions": "싱크대 하부 배수 트랩 고무 패킹 노후 여부 점검 및 1주 이내 재방문 또는 설비업체 간단 패킹 교체를 권장드립니다.",
+      "status": "revision_requested",
+      "submittedToManagerAt": "2026-12-01T11:50:17.300Z",
+      "managerReview": {
+        "actorUsername": "manager1",
+        "actorName": "박총괄 관리자 (manager1)",
+        "actorGmail": "uofficekr@gmail.com",
+        "decision": "revision_requested",
+        "comment": "보완 요청",
+        "timestamp": "2026-12-01T11:53:59.091Z"
+      },
+      "clientReview": {
+        "actorUsername": "user1",
+        "actorName": "이소유 의뢰인 (user1)",
+        "actorGmail": "a4uprint@gmail.com",
+        "decision": "approved",
+        "comment": "싱크대 하부 습기 위치 사진이 명확해 도움이 되었습니다. 최종 승인합니다.",
+        "timestamp": "2026-11-25T18:05:00+09:00"
+      },
+      "history": [
+        {
+          "actorUsername": "staff1",
+          "actorName": "김현장 인스펙터 (staff1)",
+          "actorGmail": "wuaera@gmail.com",
+          "decision": "submitted",
+          "comment": "일반 상태 점검 현장 기록 저장 및 관리자 미리보기 리뷰 제출",
+          "timestamp": "2026-11-25T15:30:00+09:00"
+        },
+        {
+          "actorUsername": "manager1",
+          "actorName": "박총괄 관리자 (manager1)",
+          "actorGmail": "uofficekr@gmail.com",
+          "decision": "approved",
+          "comment": "웹앱 관리자 검수 완료 및 의뢰인 공유 승인",
+          "timestamp": "2026-11-25T16:10:00+09:00"
+        },
+        {
+          "actorUsername": "user1",
+          "actorName": "이소유 의뢰인 (user1)",
+          "actorGmail": "a4uprint@gmail.com",
+          "decision": "approved",
+          "comment": "의뢰인 웹앱 미리보기 확인 및 최종 승인",
+          "timestamp": "2026-11-25T18:05:00+09:00"
+        },
+        {
+          "actorUsername": "staff1",
+          "actorName": "김현장 인스펙터 (staff1)",
+          "actorGmail": "wuaera@gmail.com",
+          "decision": "submitted",
+          "comment": "인스펙터 현장 기록 및 6개 서비스 상세 보고서 작성 완료 — 웹앱관리자 미리보기 리뷰 요청",
+          "timestamp": "2026-12-01T11:50:17.300Z"
+        },
+        {
+          "actorUsername": "manager1",
+          "actorName": "박총괄 관리자 (manager1)",
+          "actorGmail": "uofficekr@gmail.com",
+          "decision": "revision_requested",
+          "comment": "보완 요청",
+          "timestamp": "2026-12-01T11:53:59.091Z"
+        }
+      ],
+      "updatedAt": "2026-12-01T11:53:59.091Z"
+    },
+    {
+      "id": "rpt_ex_vacancy",
+      "reportCode": "OHS-20261126-VAC02",
+      "serviceId": "vacancy",
+      "serviceTitle": "02 · 공실 점검 관리",
+      "isExample": true,
+      "propertyAddress": "경기 성남시 분당구 판교역로 146, 판교○○오피스텔",
+      "propertyType": "오피스텔",
+      "unitNumber": "805호",
+      "scheduledDate": "2026-11-26 10:30",
+      "visitedAt": "2026-11-26T10:30:00+09:00",
+      "clientUsername": "user1",
+      "clientName": "이소유 의뢰인 (user1)",
+      "clientGmail": "a4uprint@gmail.com",
+      "inspectorUsername": "staff1",
+      "inspectorName": "김현장 인스펙터 (staff1)",
+      "inspectorGmail": "wuaera@gmail.com",
+      "managerUsername": "manager1",
+      "managerName": "박총괄 관리자 (manager1)",
+      "managerGmail": "uofficekr@gmail.com",
+      "linkedMeetEventId": "meet_02",
+      "linkedMeetSummary": "2026-11-25 Google Meet 브리핑 완료 (20분 환기·전 구간 통수 요청)",
+      "linkedMeetUri": "https://meet.google.com/ohs-vac2-2026",
+      "thirdPartyContacts": [
+        {
+          "id": "tpc_vac_1",
+          "partyType": "관리사무소",
+          "contactName": "박주임",
+          "contactPhone": "031-701-3344",
+          "contactMethod": "전화",
+          "contactedAt": "2026-11-26T09:10:00+09:00",
+          "contactResult": "통화완료",
+          "appointmentConfirmed": true,
+          "appointmentDateTime": "2026-11-26 10:20",
+          "meetingLocation": "판교○○오피스텔 지하 1층 방재실 앞",
+          "accessInstructions": "공실 관리 위임장 확인 후 우편함 마스터키 협조 수령",
+          "memo": "동절기 동파 대비 난방 가동 안내문 1부 수령"
+        }
+      ],
+      "mediaRecords": [
+        {
+          "id": "med_vac_1",
+          "type": "photo",
+          "zone": "발코니 · 외벽 창틀",
+          "title": "발코니 우측 창틀 실리콘 미세 들뜸 부위 촬영",
+          "url": "/src/assets/images/insp_vacancy_balcony_1796124806670.jpg",
+          "mimeType": "image/jpeg",
+          "capturedAt": "2026-11-26T10:52:00+09:00",
+          "capturedBy": "staff1 (wuaera@gmail.com)",
+          "note": "창틀 하단 코너 실리콘 약 4cm 구간 경화 및 미세 들뜸 확인. 우천 전 실리콘 보수 권장."
+        },
+        {
+          "id": "med_vac_2",
+          "type": "smart_glasses_video",
+          "zone": "전 구간 환기 및 배수 통수",
+          "title": "20분 교차 환기 및 욕실·주방·발코니 통수 실황 영상",
+          "url": "/sample-video/smart-glasses-vacancy",
+          "mimeType": "video/mp4",
+          "durationSec": 340,
+          "capturedAt": "2026-11-26T11:12:00+09:00",
+          "capturedBy": "staff1 (wuaera@gmail.com)",
+          "note": "전 창호 개방 환기 23분 및 모든 배수 트랩 급수 통수 후 악취 차단 확인."
+        }
+      ],
+      "checklist": [
+        {
+          "id": "chk_v1",
+          "zone": "현관 및 도어락 배터리",
+          "itemLabel": "출입문 개폐 및 배터리 잔량",
+          "status": "ok",
+          "statusText": "특이사항 없음",
+          "inspectorNote": "배터리 정상, 비상단자 작동 확인"
+        },
+        {
+          "id": "chk_v2",
+          "zone": "창호 결로 및 환기",
+          "itemLabel": "20분 이상 교차 자연 환기",
+          "status": "ok",
+          "statusText": "환기 23분 완료",
+          "inspectorNote": "실내 습도 58% → 44% 저감 확인"
+        },
+        {
+          "id": "chk_v3",
+          "zone": "보일러·분배기 압력",
+          "itemLabel": "동파 방지 및 수압 확인",
+          "status": "ok",
+          "statusText": "특이사항 없음",
+          "inspectorNote": "외출 모드 정상 가동, 압력 1.3bar"
+        },
+        {
+          "id": "chk_v4",
+          "zone": "수도 배수 트랩 악취",
+          "itemLabel": "욕실·주방·세탁실 통수",
+          "status": "ok",
+          "statusText": "통수 점검 완료",
+          "inspectorNote": "트랩 봉수 채움 및 배수 원활"
+        },
+        {
+          "id": "chk_v5",
+          "zone": "욕실 환풍기·실리콘",
+          "itemLabel": "환기팬·줄눈·코킹",
+          "status": "ok",
+          "statusText": "특이사항 없음",
+          "inspectorNote": "곰팡이 징후 없음"
+        },
+        {
+          "id": "chk_v6",
+          "zone": "발코니 외벽 창틀",
+          "itemLabel": "외부 코킹 및 누수 흔적",
+          "status": "attention",
+          "statusText": "실리콘 미세 들뜸",
+          "inspectorNote": "우측 코너 실리콘 보수 필요"
+        },
+        {
+          "id": "chk_v7",
+          "zone": "우편함·관리비 고지서",
+          "itemLabel": "고지서 수거 및 촬영 보관",
+          "status": "ok",
+          "statusText": "촬영 후 보관",
+          "inspectorNote": "11월분 관리비 고지서 촬영 후 실내 보관"
+        }
+      ],
+      "serviceSpecificData": {
+        "ventilationDuration": "10:35 ~ 10:58 (23분 자연 환기 완료)",
+        "drainFlushStatus": "욕실·주방·세탁실·발코니 4개소 통수 및 트랩 봉수 완료",
+        "mailboxStatus": "11월 관리비 고지서 및 안내문 2건 촬영 후 신발장 보관"
+      },
+      "overallSummary": "공실 장기화에 따른 공기 정체 및 배수 트랩 건조를 해소하기 위해 23분간 전 창호 교차 환기와 전 구간 통수 작업을 완료했습니다. 발코니 우측 창틀 실리콘 미세 들뜸 외 전체 컨디션 양호합니다.",
+      "recommendedActions": "봄·장마철 우천 유입 방지를 위해 다음 정기 방문 시 발코니 창틀 실리콘 부분 보수 시공을 권장드립니다.",
+      "status": "approved",
+      "submittedToManagerAt": "2026-11-26T12:15:00+09:00",
+      "managerReview": {
+        "actorUsername": "manager1",
+        "actorName": "박총괄 관리자 (manager1)",
+        "actorGmail": "uofficekr@gmail.com",
+        "decision": "approved",
+        "comment": "환기 시간 및 통수 영상 증빙 확인 완료. 의뢰인 최종 확인 단계로 공유합니다.",
+        "timestamp": "2026-11-26T13:00:00+09:00"
+      },
+      "clientReview": {
+        "actorUsername": "user1",
+        "actorName": "이소유 의뢰인 (user1)",
+        "actorGmail": "a4uprint@gmail.com",
+        "decision": "approved",
+        "comment": "환기 및 고지서 수거 확인했습니다. 보고서 승인합니다.",
+        "timestamp": "2026-11-26T14:20:00+09:00"
+      },
+      "history": [
+        {
+          "actorUsername": "staff1",
+          "actorName": "김현장 인스펙터 (staff1)",
+          "actorGmail": "wuaera@gmail.com",
+          "decision": "submitted",
+          "comment": "공실 점검 완료 보고서 제출",
+          "timestamp": "2026-11-26T12:15:00+09:00"
+        },
+        {
+          "actorUsername": "manager1",
+          "actorName": "박총괄 관리자 (manager1)",
+          "actorGmail": "uofficekr@gmail.com",
+          "decision": "approved",
+          "comment": "웹앱 관리자 승인",
+          "timestamp": "2026-11-26T13:00:00+09:00"
+        },
+        {
+          "actorUsername": "user1",
+          "actorName": "이소유 의뢰인 (user1)",
+          "actorGmail": "a4uprint@gmail.com",
+          "decision": "approved",
+          "comment": "의뢰인 최종 승인",
+          "timestamp": "2026-11-26T14:20:00+09:00"
+        }
+      ],
+      "updatedAt": "2026-11-26T14:20:00+09:00"
+    },
+    {
+      "id": "rpt_ex_moveout",
+      "reportCode": "OHS-20261128-MOV03",
+      "serviceId": "moveout",
+      "serviceTitle": "03 · 입·퇴실 상태 확인",
+      "isExample": true,
+      "propertyAddress": "서울 강서구 마곡중앙로 161, 마곡○○아파트",
+      "propertyType": "아파트",
+      "unitNumber": "102동 1204호",
+      "scheduledDate": "2026-11-28 16:00",
+      "visitedAt": "2026-11-28T16:00:00+09:00",
+      "clientUsername": "user1",
+      "clientName": "이소유 의뢰인 (user1)",
+      "clientGmail": "a4uprint@gmail.com",
+      "inspectorUsername": "staff1",
+      "inspectorName": "김현장 인스펙터 (staff1)",
+      "inspectorGmail": "wuaera@gmail.com",
+      "managerUsername": "manager1",
+      "managerName": "박총괄 관리자 (manager1)",
+      "managerGmail": "uofficekr@gmail.com",
+      "linkedMeetEventId": "meet_03",
+      "linkedMeetSummary": "2026-11-27 Google Meet 상담 완료 (퇴실 보증금 정산 및 계량기 촬영)",
+      "linkedMeetUri": "https://meet.google.com/ohs-mov3-2026",
+      "thirdPartyContacts": [
+        {
+          "id": "tpc_mov_1",
+          "partyType": "세입자",
+          "contactName": "최임차인",
+          "contactPhone": "010-7721-5409",
+          "contactMethod": "전화",
+          "contactedAt": "2026-11-28T11:20:00+09:00",
+          "contactResult": "통화완료",
+          "appointmentConfirmed": true,
+          "appointmentDateTime": "2026-11-28 16:00",
+          "meetingLocation": "마곡○○아파트 102동 1204호 세대 현관 앞",
+          "accessInstructions": "이사짐 반출 완료 후 현장 입회, 카드키 및 리모컨 일괄 반납 예정",
+          "memo": "도시가스 전출 정산 완료 여부 동시 확인 요청함"
+        },
+        {
+          "id": "tpc_mov_2",
+          "partyType": "공인중개사",
+          "contactName": "한실장 (마곡힐스공인)",
+          "contactPhone": "02-2661-9900",
+          "contactMethod": "문자/카카오톡",
+          "contactedAt": "2026-11-28T13:05:00+09:00",
+          "contactResult": "메시지전달",
+          "appointmentConfirmed": true,
+          "appointmentDateTime": "2026-11-28 16:15",
+          "meetingLocation": "마곡○○아파트 102동 1층 필로티 라운지",
+          "accessInstructions": "퇴실 확인 종료 후 신규 임차인 안내용 예비키 인계",
+          "memo": "퇴실 정산 사진 공유 요청"
+        }
+      ],
+      "mediaRecords": [
+        {
+          "id": "med_mov_1",
+          "type": "photo",
+          "zone": "복도 계량기함",
+          "title": "102동 1204호 전기 계량기 최종 지침(43789.2 kWh) 촬영",
+          "url": "/src/assets/images/insp_moveout_meter_1796124807899.jpg",
+          "mimeType": "image/jpeg",
+          "capturedAt": "2026-11-28T16:45:00+09:00",
+          "capturedBy": "staff1 (wuaera@gmail.com)",
+          "note": "세입자 입회 하에 전기 43789.2 kWh, 수도 1284.5 ㎥, 가스 3912.0 ㎥ 최종 지침 촬영 완료."
+        },
+        {
+          "id": "med_mov_2",
+          "type": "video",
+          "zone": "빌트인 가전 작동 테스트",
+          "title": "시스템에어컨·인덕션·세탁기·냉장고 작동 검수 영상",
+          "url": "/sample-video/moveout-appliances",
+          "mimeType": "video/mp4",
+          "durationSec": 195,
+          "capturedAt": "2026-11-28T17:10:00+09:00",
+          "capturedBy": "staff1 (wuaera@gmail.com)",
+          "note": "전 가전 전원 및 냉난방·배수 작동 정상 확인, 리모컨 3개·카드키 2매 회수 촬영."
+        }
+      ],
+      "checklist": [
+        {
+          "id": "chk_m1",
+          "zone": "현관문 및 디지털키",
+          "itemLabel": "비밀번호 초기화 및 카드키 회수",
+          "status": "ok",
+          "statusText": "초기화 및 정상",
+          "inspectorNote": "카드키 2매 회수 및 임시 비밀번호 변경"
+        },
+        {
+          "id": "chk_m2",
+          "zone": "벽지 및 바닥 마루",
+          "itemLabel": "원상복구 파손 대조",
+          "status": "ok",
+          "statusText": "생활 스크래치 외 양호",
+          "inspectorNote": "거실 미세 스크래치 1개소(통상 마모 범위)"
+        },
+        {
+          "id": "chk_m3",
+          "zone": "빌트인 가전",
+          "itemLabel": "냉장고·세탁기·인덕션",
+          "status": "ok",
+          "statusText": "작동 정상",
+          "inspectorNote": "전 가전 전원/작동 이상 없음"
+        },
+        {
+          "id": "chk_m4",
+          "zone": "에어컨 및 리모컨",
+          "itemLabel": "작동 및 리모컨 회수",
+          "status": "ok",
+          "statusText": "비품 회수 확인",
+          "inspectorNote": "시스템 에어컨 리모컨 3개 회수 완료"
+        },
+        {
+          "id": "chk_m5",
+          "zone": "욕실 도기 및 수전",
+          "itemLabel": "파손·크랙 및 배수",
+          "status": "ok",
+          "statusText": "특이사항 없음",
+          "inspectorNote": "도기 크랙 없음"
+        },
+        {
+          "id": "chk_m6",
+          "zone": "주방 싱크대 및 인덕션",
+          "itemLabel": "상판·하부 호스 연결부",
+          "status": "attention",
+          "statusText": "하부 물기 확인",
+          "inspectorNote": "퇴실 청소 직후 호스 연결부 약간의 물기 잔존, 24시간 건조 후 재확인 권장"
+        },
+        {
+          "id": "chk_m7",
+          "zone": "계량기(전기·수도·가스)",
+          "itemLabel": "최종 지침 촬영",
+          "status": "ok",
+          "statusText": "최종 지침 촬영 완료",
+          "inspectorNote": "3종 계량기 근접 촬영 완료"
+        }
+      ],
+      "serviceSpecificData": {
+        "electricMeter": "43,789.2 kWh",
+        "waterGasMeter": "수도 1,284.5 ㎥ / 가스 3,912.0 ㎥",
+        "returnedItems": "카드키 2매, 공동현관 태그 2개, 에어컨 리모컨 3개, 음식물쓰레기 카드 1매"
+      },
+      "overallSummary": "세입자 퇴실 시점 원상복구 점검, 빌트인 가전 작동 검수, 지급 비품 전량 회수 및 전기·수도·가스 계량기 최종 지침 기록을 완료했습니다. 주방 싱크대 하부 물기는 청소 직후 잔존 물기 여부 확인을 권장합니다.",
+      "recommendedActions": "보증금 정산 시 계량기 지침 사진 기준으로 공과금 정산을 진행하시고, 신규 입주 전 싱크대 하부 건조 상태를 한 번 더 확인하시기 바랍니다.",
+      "status": "approved",
+      "submittedToManagerAt": "2026-11-28T18:20:00+09:00",
+      "managerReview": {
+        "actorUsername": "manager1",
+        "actorName": "박총괄 관리자 (manager1)",
+        "actorGmail": "uofficekr@gmail.com",
+        "decision": "approved",
+        "comment": "계량기 지침 및 세입자·공인중개사 약속 장소 기록 확인 완료.",
+        "timestamp": "2026-11-28T19:00:00+09:00"
+      },
+      "clientReview": {
+        "actorUsername": "user1",
+        "actorName": "이소유 의뢰인 (user1)",
+        "actorGmail": "a4uprint@gmail.com",
+        "decision": "approved",
+        "comment": "보증금 정산 증빙으로 충분합니다. 승인합니다.",
+        "timestamp": "2026-11-28T20:10:00+09:00"
+      },
+      "history": [
+        {
+          "actorUsername": "staff1",
+          "actorName": "김현장 인스펙터 (staff1)",
+          "actorGmail": "wuaera@gmail.com",
+          "decision": "submitted",
+          "comment": "입·퇴실 상태 확인 보고서 제출",
+          "timestamp": "2026-11-28T18:20:00+09:00"
+        },
+        {
+          "actorUsername": "manager1",
+          "actorName": "박총괄 관리자 (manager1)",
+          "actorGmail": "uofficekr@gmail.com",
+          "decision": "approved",
+          "comment": "관리자 검수 승인",
+          "timestamp": "2026-11-28T19:00:00+09:00"
+        },
+        {
+          "actorUsername": "user1",
+          "actorName": "이소유 의뢰인 (user1)",
+          "actorGmail": "a4uprint@gmail.com",
+          "decision": "approved",
+          "comment": "의뢰인 최종 승인",
+          "timestamp": "2026-11-28T20:10:00+09:00"
+        }
+      ],
+      "updatedAt": "2026-11-28T20:10:00+09:00"
+    },
+    {
+      "id": "rpt_ex_supervision",
+      "reportCode": "OHS-20261129-SUP04",
+      "serviceId": "supervision",
+      "serviceTitle": "04 · 현장 감독 대행",
+      "isExample": true,
+      "propertyAddress": "경기 수원시 영통구 광교중앙로 145, 광교○○아파트",
+      "propertyType": "아파트",
+      "unitNumber": "203동 901호",
+      "scheduledDate": "2026-11-29 09:00",
+      "visitedAt": "2026-11-29T08:50:00+09:00",
+      "clientUsername": "user1",
+      "clientName": "이소유 의뢰인 (user1)",
+      "clientGmail": "a4uprint@gmail.com",
+      "inspectorUsername": "staff1",
+      "inspectorName": "김현장 인스펙터 (staff1)",
+      "inspectorGmail": "wuaera@gmail.com",
+      "managerUsername": "manager1",
+      "managerName": "박총괄 관리자 (manager1)",
+      "managerGmail": "uofficekr@gmail.com",
+      "linkedMeetEventId": "meet_04",
+      "linkedMeetSummary": "2026-11-28 Google Meet 협의 (입주청소 및 도어락 교체 입회 감독)",
+      "linkedMeetUri": "https://meet.google.com/ohs-sup4-2026",
+      "thirdPartyContacts": [
+        {
+          "id": "tpc_sup_1",
+          "partyType": "청소업체",
+          "contactName": "박클린 팀장 (에어클린홈)",
+          "contactPhone": "010-5588-3021",
+          "contactMethod": "전화",
+          "contactedAt": "2026-11-28T17:40:00+09:00",
+          "contactResult": "통화완료",
+          "appointmentConfirmed": true,
+          "appointmentDateTime": "2026-11-29 09:00",
+          "meetingLocation": "광교○○아파트 203동 지하 1층 엘리베이터 홀 앞",
+          "accessInstructions": "현장 인스펙터 선도착 후 호실 개방 및 작업 범위 브리핑",
+          "memo": "창틀·배수구·후드 분해 청소 포함 확인"
+        },
+        {
+          "id": "tpc_sup_2",
+          "partyType": "수리업체",
+          "contactName": "윤기사 (수원스마트락)",
+          "contactPhone": "010-3349-7120",
+          "contactMethod": "문자/카카오톡",
+          "contactedAt": "2026-11-28T18:10:00+09:00",
+          "contactResult": "통화완료",
+          "appointmentConfirmed": true,
+          "appointmentDateTime": "2026-11-29 14:30",
+          "meetingLocation": "광교○○아파트 203동 901호 세대 현관 앞",
+          "accessInstructions": "청소 마감 직전 방문하여 디지털 도어락 교체 및 신규 비밀번호 등록",
+          "memo": "보증서 및 카드키 2매 인스펙터 직접 수령"
+        }
+      ],
+      "mediaRecords": [
+        {
+          "id": "med_sup_1",
+          "type": "photo",
+          "zone": "현관 출입문 · 도어락",
+          "title": "도어락 교체 완료 및 입주청소 마감 현관 검수 촬영",
+          "url": "/src/assets/images/insp_supervision_repair_1796124807444.jpg",
+          "mimeType": "image/jpeg",
+          "capturedAt": "2026-11-29T16:25:00+09:00",
+          "capturedBy": "staff1 (wuaera@gmail.com)",
+          "note": "신규 푸시풀 도어락 정상 작동 확인, 현관 타일 및 신발장 내부 청소 마감 검수 완료."
+        },
+        {
+          "id": "med_sup_2",
+          "type": "smart_glasses_video",
+          "zone": "최종 시건 및 작업 검수",
+          "title": "업체 철수 후 창호 잠금·소등·도어락 시건 최종 인증 영상",
+          "url": "/sample-video/supervision-final-lock",
+          "mimeType": "video/mp4",
+          "durationSec": 165,
+          "capturedAt": "2026-11-29T16:40:00+09:00",
+          "capturedBy": "staff1 (wuaera@gmail.com)",
+          "note": "모든 작업자 철수 확인 후 창문 6개소 잠금, 분전함/조명 소등, 현관 시건 인증."
+        }
+      ],
+      "checklist": [
+        {
+          "id": "chk_s1",
+          "zone": "사전 도착 및 출입 개방",
+          "itemLabel": "예약 10분 전 도착 및 열쇠 인계",
+          "status": "ok",
+          "statusText": "08:50 도착 완료",
+          "inspectorNote": "청소팀 도착 전 사전 상태 촬영 완료"
+        },
+        {
+          "id": "chk_s2",
+          "zone": "청소업체 작업 감독",
+          "itemLabel": "요청 범위(후드·창틀·욕실) 이행",
+          "status": "ok",
+          "statusText": "검수 합격",
+          "inspectorNote": "욕실 배수구 및 주방 후드 기름때 제거 확인"
+        },
+        {
+          "id": "chk_s3",
+          "zone": "도어락 수리업체 감독",
+          "itemLabel": "도어락 교체 및 등록 테스트",
+          "status": "ok",
+          "statusText": "교체 및 테스트 정상",
+          "inspectorNote": "카드키 2매·임시 비밀번호 정상 등록"
+        },
+        {
+          "id": "chk_s4",
+          "zone": "작업 전·후 비교 기록",
+          "itemLabel": "전·후 사진 및 영상 대조",
+          "status": "ok",
+          "statusText": "비교 기록 완료",
+          "inspectorNote": "현관·거실·주방 전후 대조 완료"
+        },
+        {
+          "id": "chk_s5",
+          "zone": "최종 시건 및 소등 확인",
+          "itemLabel": "창호 잠금·전원 차단·출입문 시건",
+          "status": "ok",
+          "statusText": "최종 시건 완료",
+          "inspectorNote": "16:40 전원·가스·창호·현관 최종 잠금 인증"
+        }
+      ],
+      "serviceSpecificData": {
+        "vendorInfo": "에어클린홈(청소 2인) / 수원스마트락(도어락 교체 1인)",
+        "attendanceTime": "08:50 도착 개방 ~ 16:40 최종 철수·시건 (7시간 50분 입회)",
+        "finalLockCheck": "거실/방 창호 6개소 잠금, 조명 소등, 도어락 잠금 영상 인증 완료"
+      },
+      "overallSummary": "입주청소 및 현관 디지털 도어락 교체 업체 방문 일정에 전일 동행 입회하여 작업 품질 검수와 열쇠·비밀번호 인계, 철수 후 최종 시건 확인까지 완료했습니다.",
+      "recommendedActions": "신규 도어락 임시 비밀번호를 의뢰인 대시보드 보안 메모에서 확인하시고, 입주 시 마스터 비밀번호로 변경해 사용하시기 바랍니다.",
+      "status": "approved",
+      "submittedToManagerAt": "2026-11-29T17:15:00+09:00",
+      "managerReview": {
+        "actorUsername": "manager1",
+        "actorName": "박총괄 관리자 (manager1)",
+        "actorGmail": "uofficekr@gmail.com",
+        "decision": "approved",
+        "comment": "청소·수리업체 약속 장소 및 최종 시건 인증 영상 확인 완료.",
+        "timestamp": "2026-11-29T17:45:00+09:00"
+      },
+      "clientReview": {
+        "actorUsername": "user1",
+        "actorName": "이소유 의뢰인 (user1)",
+        "actorGmail": "a4uprint@gmail.com",
+        "decision": "approved",
+        "comment": "8시간 가까이 입회 감독해 주셔서 안심되었습니다. 최종 승인합니다.",
+        "timestamp": "2026-11-29T19:00:00+09:00"
+      },
+      "history": [
+        {
+          "actorUsername": "staff1",
+          "actorName": "김현장 인스펙터 (staff1)",
+          "actorGmail": "wuaera@gmail.com",
+          "decision": "submitted",
+          "comment": "현장 감독 대행 보고서 제출",
+          "timestamp": "2026-11-29T17:15:00+09:00"
+        },
+        {
+          "actorUsername": "manager1",
+          "actorName": "박총괄 관리자 (manager1)",
+          "actorGmail": "uofficekr@gmail.com",
+          "decision": "approved",
+          "comment": "관리자 승인",
+          "timestamp": "2026-11-29T17:45:00+09:00"
+        },
+        {
+          "actorUsername": "user1",
+          "actorName": "이소유 의뢰인 (user1)",
+          "actorGmail": "a4uprint@gmail.com",
+          "decision": "approved",
+          "comment": "의뢰인 최종 승인",
+          "timestamp": "2026-11-29T19:00:00+09:00"
+        }
+      ],
+      "updatedAt": "2026-11-29T19:00:00+09:00"
+    },
+    {
+      "id": "rpt_ex_urgent",
+      "reportCode": "OHS-20261201-URG05",
+      "serviceId": "urgent",
+      "serviceTitle": "05 · 시설 이상 긴급 확인",
+      "isExample": true,
+      "propertyAddress": "서울 송파구 위례성대로 98, 위례○○아파트",
+      "propertyType": "아파트",
+      "unitNumber": "301동 604호",
+      "scheduledDate": "2026-12-01 11:00",
+      "visitedAt": "2026-12-01T10:55:00+09:00",
+      "clientUsername": "user1",
+      "clientName": "이소유 의뢰인 (user1)",
+      "clientGmail": "a4uprint@gmail.com",
+      "inspectorUsername": "staff1",
+      "inspectorName": "김현장 인스펙터 (staff1)",
+      "inspectorGmail": "wuaera@gmail.com",
+      "managerUsername": "manager1",
+      "managerName": "박총괄 관리자 (manager1)",
+      "managerGmail": "uofficekr@gmail.com",
+      "linkedMeetEventId": "meet_05",
+      "linkedMeetSummary": "2026-12-01 긴급 Google Meet 화상 브리핑 (보일러 분배기 누수 의심)",
+      "linkedMeetUri": "https://meet.google.com/ohs-urg5-2026",
+      "thirdPartyContacts": [
+        {
+          "id": "tpc_urg_1",
+          "partyType": "관리사무소",
+          "contactName": "송시설 과장",
+          "contactPhone": "02-402-7788",
+          "contactMethod": "전화",
+          "contactedAt": "2026-12-01T09:40:00+09:00",
+          "contactResult": "통화완료",
+          "appointmentConfirmed": true,
+          "appointmentDateTime": "2026-12-01 11:00",
+          "meetingLocation": "위례○○아파트 301동 604호 다용도실(관리소 시설과장 동행)",
+          "accessInstructions": "공용 입상배관 여부 확인 위해 시설과장 현장 동행",
+          "memo": "아래층 504호 세대 천장 피해 여부 사전 확인 완료(피해 없음)"
+        },
+        {
+          "id": "tpc_urg_2",
+          "partyType": "수리업체",
+          "contactName": "강설비 대표 (송파보일러설비)",
+          "contactPhone": "010-9120-4455",
+          "contactMethod": "전화",
+          "contactedAt": "2026-12-01T12:10:00+09:00",
+          "contactResult": "통화완료",
+          "appointmentConfirmed": true,
+          "appointmentDateTime": "2026-12-01 11:30",
+          "meetingLocation": "위례○○아파트 301동 경비실 앞 합류 후 604호 이동",
+          "accessInstructions": "분배기 밸브 규격(20A 황동) 현장 실측 및 견적 산출",
+          "memo": "밸브 교체 견적 180,000원(부품·공임 포함) 접수"
+        }
+      ],
+      "mediaRecords": [
+        {
+          "id": "med_urg_1",
+          "type": "photo",
+          "zone": "보일러실 · 난방 분배기",
+          "title": "보일러 하단 황동 분배기 압력계 및 미세 누수 부위 정밀 촬영",
+          "url": "/src/assets/images/insp_urgent_boiler_1796124808310.jpg",
+          "mimeType": "image/jpeg",
+          "capturedAt": "2026-12-01T11:25:00+09:00",
+          "capturedBy": "staff1 (wuaera@gmail.com)",
+          "note": "난방 공급 헤더 3번 밸브 나사선에서 분당 1~2방울 누수 및 수압계 0.6bar 저하 확인."
+        },
+        {
+          "id": "med_urg_2",
+          "type": "video",
+          "zone": "보일러실 · 아래층 504호 확인",
+          "title": "보일러 에러 점등 및 분배기 밸브 누수 현장 브리핑 영상",
+          "url": "/sample-video/urgent-boiler-leak",
+          "mimeType": "video/mp4",
+          "durationSec": 210,
+          "capturedAt": "2026-12-01T11:45:00+09:00",
+          "capturedBy": "staff1 (wuaera@gmail.com)",
+          "note": "관리사무소 시설과장 입회 하에 공용배관 이상 아님(세대 전용 분배기 밸브 노후) 판정 설명 영상."
+        }
+      ],
+      "checklist": [
+        {
+          "id": "chk_u1",
+          "zone": "누수 발원지 및 습기 확산",
+          "itemLabel": "보일러실 바닥 및 벽면 습기 측정",
+          "status": "urgent",
+          "statusText": "3번 밸브 미세 누수",
+          "inspectorNote": "다용도실 타일 바닥 소량 고임 확인, 흡수포 임시 조치"
+        },
+        {
+          "id": "chk_u2",
+          "zone": "보일러·분배기·차단기",
+          "itemLabel": "압력계 및 보일러 작동 코드",
+          "status": "attention",
+          "statusText": "수압 0.6bar 저하",
+          "inspectorNote": "보충수 공급 후 임시 정상화, 밸브 교체 필요"
+        },
+        {
+          "id": "chk_u3",
+          "zone": "아래층 피해 및 공용부 협의",
+          "itemLabel": "504호 확인 및 관리소 입회",
+          "status": "ok",
+          "statusText": "아래층 피해 없음",
+          "inspectorNote": "504호 천장 이상 없음, 세대 전용부 판정"
+        },
+        {
+          "id": "chk_u4",
+          "zone": "현장 치수 및 자재 사양 촬영",
+          "itemLabel": "수리 견적용 배관 규격 촬영",
+          "status": "ok",
+          "statusText": "20A 규격 촬영 완료",
+          "inspectorNote": "설비업체 견적 산출용 근접 사진 전달"
+        },
+        {
+          "id": "chk_u5",
+          "zone": "임시 조치 및 보수 일정 연계",
+          "itemLabel": "밸브 차단 및 업체 견적 접수",
+          "status": "ok",
+          "statusText": "임시 차단 및 견적 완료",
+          "inspectorNote": "3번 분기 밸브 잠금 후 설비업체 방문 일정 확보"
+        }
+      ],
+      "serviceSpecificData": {
+        "faultCodeOrCause": "세대 난방 분배기 3번 구역 황동 볼밸브 패킹 노후 누수 / 수압 0.6bar",
+        "downstreamImpact": "아래층 504호 누수 피해 없음, 관리사무소 입회 결과 공용부 아닌 세대 전용부 판정",
+        "repairEstimateLink": "송파보일러설비 180,000원 견적 확보 (익일 오전 교체 가능)"
+      },
+      "overallSummary": "긴급 신고 접수 2시간 만에 현장 방문하여 보일러 하단 분배기 3번 밸브 미세 누수를 특정하고, 관리사무소 동행 하에 아래층 피해 없음을 확인했습니다. 임시 밸브 잠금 조치 및 전문 설비업체 견적(18만원)을 확보했습니다.",
+      "recommendedActions": "확보된 견적 승인 시 12월 2일 오전 중 설비업체 방문 및 인스펙터 현장 감독 입회로 즉시 교체를 진행할 수 있습니다.",
+      "status": "approved",
+      "submittedToManagerAt": "2026-12-01T12:40:00+09:00",
+      "managerReview": {
+        "actorUsername": "manager1",
+        "actorName": "박총괄 관리자 (manager1)",
+        "actorGmail": "uofficekr@gmail.com",
+        "decision": "approved",
+        "comment": "긴급 출동 타임라인, 관리사무소 협의, 견적서 연계 모두 완벽합니다. 의뢰인께 즉시 공유합니다.",
+        "timestamp": "2026-12-01T12:55:00+09:00"
+      },
+      "clientReview": {
+        "actorUsername": "user1",
+        "actorName": "이소유 의뢰인 (user1)",
+        "actorGmail": "a4uprint@gmail.com",
+        "decision": "approved",
+        "comment": "빠른 현장 확인과 임시 조치 감사합니다. 보고서 최종 승인하며 수리 진행 요청드립니다.",
+        "timestamp": "2026-12-01T13:15:00+09:00"
+      },
+      "history": [
+        {
+          "actorUsername": "staff1",
+          "actorName": "김현장 인스펙터 (staff1)",
+          "actorGmail": "wuaera@gmail.com",
+          "decision": "submitted",
+          "comment": "시설 이상 긴급 확인 보고서 제출",
+          "timestamp": "2026-12-01T12:40:00+09:00"
+        },
+        {
+          "actorUsername": "manager1",
+          "actorName": "박총괄 관리자 (manager1)",
+          "actorGmail": "uofficekr@gmail.com",
+          "decision": "approved",
+          "comment": "웹앱 관리자 승인",
+          "timestamp": "2026-12-01T12:55:00+09:00"
+        },
+        {
+          "actorUsername": "user1",
+          "actorName": "이소유 의뢰인 (user1)",
+          "actorGmail": "a4uprint@gmail.com",
+          "decision": "approved",
+          "comment": "의뢰인 최종 승인",
+          "timestamp": "2026-12-01T13:15:00+09:00"
+        }
+      ],
+      "updatedAt": "2026-12-01T13:15:00+09:00"
+    },
+    {
+      "id": "rpt_ex_regular",
+      "reportCode": "OHS-20261201-REG06",
+      "serviceId": "regular",
+      "serviceTitle": "06 · 정기 점검 · 기록 촬영",
+      "isExample": true,
+      "propertyAddress": "경기 하남시 미사강변중앙로 180, 미사○○아파트",
+      "propertyType": "아파트",
+      "unitNumber": "105동 1802호",
+      "scheduledDate": "2026-12-01 15:00",
+      "visitedAt": "2026-12-01T15:00:00+09:00",
+      "clientUsername": "user1",
+      "clientName": "이소유 의뢰인 (user1)",
+      "clientGmail": "a4uprint@gmail.com",
+      "inspectorUsername": "staff1",
+      "inspectorName": "김현장 인스펙터 (staff1)",
+      "inspectorGmail": "wuaera@gmail.com",
+      "managerUsername": "manager1",
+      "managerName": "박총괄 관리자 (manager1)",
+      "managerGmail": "uofficekr@gmail.com",
+      "linkedMeetEventId": "meet_06",
+      "linkedMeetSummary": "2026-12-01 Google Meet 정기점검 확인 (전월 비교 및 매물 광각 촬영)",
+      "linkedMeetUri": "https://meet.google.com/ohs-reg6-2026",
+      "thirdPartyContacts": [
+        {
+          "id": "tpc_reg_1",
+          "partyType": "세입자",
+          "contactName": "오임차인",
+          "contactPhone": "010-6302-1180",
+          "contactMethod": "문자/카카오톡",
+          "contactedAt": "2026-11-30T16:20:00+09:00",
+          "contactResult": "통화완료",
+          "appointmentConfirmed": true,
+          "appointmentDateTime": "2026-12-01 15:00",
+          "meetingLocation": "미사○○아파트 105동 1층 공동현관 호출 후 1802호 입회",
+          "accessInstructions": "세입자 재택 시간 맞춰 방문 점검 및 채광 좋은 오후 시간대 기록 촬영",
+          "memo": "세입자 특이 요청사항(거실 창틀 먼지 확인) 없음 확인"
+        }
+      ],
+      "mediaRecords": [
+        {
+          "id": "med_reg_1",
+          "type": "photo",
+          "zone": "거실 · 전면 창호",
+          "title": "12월 정기 점검 거실 마루·채광·창호 광각 기록 촬영",
+          "url": "/src/assets/images/insp_regular_living_1796124808311.jpg",
+          "mimeType": "image/jpeg",
+          "capturedAt": "2026-12-01T15:20:00+09:00",
+          "capturedBy": "staff1 (wuaera@gmail.com)",
+          "note": "전월(11월) 대비 마루 들뜸·변색·결로 이상 전혀 없으며 매도/임대 홍보 활용 가능한 고해상도 컷 확보."
+        },
+        {
+          "id": "med_reg_2",
+          "type": "smart_glasses_video",
+          "zone": "실내 전체 동선 기록",
+          "title": "12월 정기 점검 전 구역 고화질 동선 영상",
+          "url": "/sample-video/regular-monthly-tour",
+          "mimeType": "video/mp4",
+          "durationSec": 240,
+          "capturedAt": "2026-12-01T15:42:00+09:00",
+          "capturedBy": "staff1 (wuaera@gmail.com)",
+          "note": "거실 → 주방 → 안방 → 드레스룸 → 욕실 순서로 전월 대비 비교 내레이션 포함 촬영."
+        }
+      ],
+      "checklist": [
+        {
+          "id": "chk_r1",
+          "zone": "전월 대비 구역별 변화",
+          "itemLabel": "11월 점검표 대비 컨디션 대조",
+          "status": "ok",
+          "statusText": "전월 대비 양호 유지",
+          "inspectorNote": "신규 하자 또는 오염 발생 없음"
+        },
+        {
+          "id": "chk_r2",
+          "zone": "동절기 중점 예방 점검",
+          "itemLabel": "외벽 결로 및 배관 동파 예방",
+          "status": "ok",
+          "statusText": "이상 없음",
+          "inspectorNote": "창호 하단 결로 수치 정상"
+        },
+        {
+          "id": "chk_r3",
+          "zone": "매물·자산용 고해상도 촬영",
+          "itemLabel": "광각 사진 12매 및 동선 영상",
+          "status": "ok",
+          "statusText": "촬영 완료",
+          "inspectorNote": "채광 최상 조건으로 기록 완료"
+        },
+        {
+          "id": "chk_r4",
+          "zone": "관리사무소 공지사항 확인",
+          "itemLabel": "장기수선 및 정기 점검 일정",
+          "status": "ok",
+          "statusText": "공지 2건 전달",
+          "inspectorNote": "12/15 승강기 정기점검 및 저수조 청소 공지 첨부"
+        },
+        {
+          "id": "chk_r5",
+          "zone": "후속 조치 우선순위",
+          "itemLabel": "차기 월간 점검 권장 사항",
+          "status": "ok",
+          "statusText": "유지 관리 권장",
+          "inspectorNote": "긴급 보수 필요 항목 없음"
+        }
+      ],
+      "serviceSpecificData": {
+        "monthComparison": "11월 점검 대비 거실·침실·욕실 전 구역 동일 양호 상태 유지 (신규 결함 0건)",
+        "seasonalFocus": "겨울철 대비 다용도실 배관 보온재 밀착 확인 및 보일러 난방 순환 정상",
+        "complexNotice": "12/15(화) 105동 승강기 정기점검, 12/20(일) 단지 저수조 청소 일정 확인"
+      },
+      "overallSummary": "12월 정기 점검 결과 직전 월과 비교하여 신규 하자나 결로 징후 없이 최상의 주거 컨디션이 유지되고 있습니다. 매물 소개 및 자산 이력 보관용 고해상도 사진과 실내 동선 영상을 함께 등록했습니다.",
+      "recommendedActions": "단지 12월 장기수선 공지(승강기 점검·저수조 청소) 사항만 참고하시고, 다음 달 정기 점검 시에도 동일 루틴으로 유지 관리하시면 됩니다.",
+      "status": "approved",
+      "submittedToManagerAt": "2026-12-01T16:05:00+09:00",
+      "managerReview": {
+        "actorUsername": "manager1",
+        "actorName": "박총괄 관리자 (manager1)",
+        "actorGmail": "uofficekr@gmail.com",
+        "decision": "approved",
+        "comment": "전월 대비 비교표 및 고해상도 촬영본 확인 완료. 의뢰인 최종 승인 요청합니다.",
+        "timestamp": "2026-12-01T16:20:00+09:00"
+      },
+      "clientReview": {
+        "actorUsername": "user1",
+        "actorName": "이소유 의뢰인 (user1)",
+        "actorGmail": "a4uprint@gmail.com",
+        "decision": "approved",
+        "comment": "매월 비교 리포트 덕분에 해외에서도 안심됩니다. 최종 승인합니다.",
+        "timestamp": "2026-12-01T16:45:00+09:00"
+      },
+      "history": [
+        {
+          "actorUsername": "staff1",
+          "actorName": "김현장 인스펙터 (staff1)",
+          "actorGmail": "wuaera@gmail.com",
+          "decision": "submitted",
+          "comment": "정기 점검·기록 촬영 보고서 제출",
+          "timestamp": "2026-12-01T16:05:00+09:00"
+        },
+        {
+          "actorUsername": "manager1",
+          "actorName": "박총괄 관리자 (manager1)",
+          "actorGmail": "uofficekr@gmail.com",
+          "decision": "approved",
+          "comment": "웹앱 관리자 승인",
+          "timestamp": "2026-12-01T16:20:00+09:00"
+        },
+        {
+          "actorUsername": "user1",
+          "actorName": "이소유 의뢰인 (user1)",
+          "actorGmail": "a4uprint@gmail.com",
+          "decision": "approved",
+          "comment": "의뢰인 최종 승인",
+          "timestamp": "2026-12-01T16:45:00+09:00"
+        }
+      ],
+      "updatedAt": "2026-12-01T16:45:00+09:00"
+    },
+    {
+      "id": "rpt_live_pending_manager",
+      "reportCode": "OHS-20261201-LIVE01",
+      "serviceId": "urgent",
+      "serviceTitle": "05 · 시설 이상 긴급 확인 (승인 테스트)",
+      "isExample": false,
+      "propertyAddress": "경기 성남시 분당구 판교원로 68, 판교○○아파트",
+      "propertyType": "아파트",
+      "unitNumber": "402동 701호",
+      "scheduledDate": "2026-12-01 13:30",
+      "visitedAt": "2026-12-01T13:35:00+09:00",
+      "clientUsername": "user1",
+      "clientName": "이소유 의뢰인 (user1)",
+      "clientGmail": "a4uprint@gmail.com",
+      "inspectorUsername": "staff1",
+      "inspectorName": "김현장 인스펙터 (staff1)",
+      "inspectorGmail": "wuaera@gmail.com",
+      "managerUsername": "manager1",
+      "managerName": "박총괄 관리자 (manager1)",
+      "managerGmail": "uofficekr@gmail.com",
+      "linkedMeetEventId": "meet_05",
+      "linkedMeetSummary": "2026-12-01 긴급 점검 화상 상담 연동",
+      "linkedMeetUri": "https://meet.google.com/ohs-urg5-2026",
+      "thirdPartyContacts": [
+        {
+          "id": "tpc_live_1",
+          "partyType": "관리사무소",
+          "contactName": "이시설 대리",
+          "contactPhone": "031-801-4400",
+          "contactMethod": "전화",
+          "contactedAt": "2026-12-01T12:00:00+09:00",
+          "contactResult": "통화완료",
+          "appointmentConfirmed": true,
+          "appointmentDateTime": "2026-12-01 13:30",
+          "meetingLocation": "판교○○아파트 402동 1층 우편함 앞",
+          "accessInstructions": "지하주차장 배관 도면 지참 후 세대 동행",
+          "memo": "세입자 부재로 관리사무소 대리 입회 확인"
+        }
+      ],
+      "mediaRecords": [
+        {
+          "id": "med_live_1",
+          "type": "photo",
+          "zone": "다용도실 · 보일러 배관",
+          "title": "분배기 리턴 밸브 미세 결로·누수 흔적 촬영",
+          "url": "/src/assets/images/insp_urgent_boiler_1796124808310.jpg",
+          "mimeType": "image/jpeg",
+          "capturedAt": "2026-12-01T13:55:00+09:00",
+          "capturedBy": "staff1 (wuaera@gmail.com)",
+          "note": "현재 웹앱관리자(manager1) 리뷰 대기 중인 실시간 제출 건입니다."
+        }
+      ],
+      "checklist": [
+        {
+          "id": "chk_l1",
+          "zone": "누수 발원지 확인",
+          "itemLabel": "보일러 분배기 주변 습기 측정",
+          "status": "attention",
+          "statusText": "미세 누수 확인",
+          "inspectorNote": "보수 업체 견적 확인 필요"
+        },
+        {
+          "id": "chk_l2",
+          "zone": "아래층 세대 확인",
+          "itemLabel": "601호 천장 이상 여부",
+          "status": "ok",
+          "statusText": "피해 없음",
+          "inspectorNote": "관리사무소 동행 확인 완료"
+        }
+      ],
+      "serviceSpecificData": {
+        "faultCodeOrCause": "분배기 리턴 밸브 미세 누수 의심",
+        "downstreamImpact": "아래층 피해 없음",
+        "repairEstimateLink": "분당설비 견적 대기 중"
+      },
+      "overallSummary": "인스펙터(staff1)가 방금 제출한 보고서로, 현재 웹앱관리자(manager1) 리뷰 승인 대기 상태입니다. 관리자 승인 후 의뢰인(user1) 승인까지 완료되어야 PDF 다운로드가 열립니다.",
+      "recommendedActions": "웹앱관리자 계정(manager1)으로 전환하여 미리보기 리뷰 후 승인해 주세요.",
+      "status": "pending_manager",
+      "submittedToManagerAt": "2026-12-01T14:15:00+09:00",
+      "history": [
+        {
+          "actorUsername": "staff1",
+          "actorName": "김현장 인스펙터 (staff1)",
+          "actorGmail": "wuaera@gmail.com",
+          "decision": "submitted",
+          "comment": "현장 긴급 확인 완료 후 웹앱관리자 미리보기 리뷰 요청",
+          "timestamp": "2026-12-01T14:15:00+09:00"
+        }
+      ],
+      "updatedAt": "2026-12-01T14:15:00+09:00"
+    },
+    {
+      "id": "rpt_live_pending_client",
+      "reportCode": "OHS-20261201-LIVE02",
+      "serviceId": "supervision",
+      "serviceTitle": "04 · 현장 감독 대행 (의뢰인 승인 테스트)",
+      "isExample": false,
+      "propertyAddress": "인천 연수구 송도과학로 32, 송도○○오피스텔",
+      "propertyType": "오피스텔",
+      "unitNumber": "201동 1109호",
+      "scheduledDate": "2026-12-01 10:00",
+      "visitedAt": "2026-12-01T09:55:00+09:00",
+      "clientUsername": "user1",
+      "clientName": "이소유 의뢰인 (user1)",
+      "clientGmail": "a4uprint@gmail.com",
+      "inspectorUsername": "staff1",
+      "inspectorName": "김현장 인스펙터 (staff1)",
+      "inspectorGmail": "wuaera@gmail.com",
+      "managerUsername": "manager1",
+      "managerName": "박총괄 관리자 (manager1)",
+      "managerGmail": "uofficekr@gmail.com",
+      "linkedMeetEventId": "meet_04",
+      "linkedMeetSummary": "Google Meet 화상 상담 기반 현장 입회",
+      "linkedMeetUri": "https://meet.google.com/ohs-sup4-2026",
+      "thirdPartyContacts": [
+        {
+          "id": "tpc_live_2",
+          "partyType": "청소업체",
+          "contactName": "김팀장 (송도홈케어)",
+          "contactPhone": "010-2219-8801",
+          "contactMethod": "전화",
+          "contactedAt": "2026-11-30T14:00:00+09:00",
+          "contactResult": "통화완료",
+          "appointmentConfirmed": true,
+          "appointmentDateTime": "2026-12-01 10:00",
+          "meetingLocation": "송도○○오피스텔 201동 1층 보안 게이트 앞",
+          "accessInstructions": "카드키 인계 및 입회 시작",
+          "memo": "창틀·욕실 곰팡이 제거 포함"
+        }
+      ],
+      "mediaRecords": [
+        {
+          "id": "med_live_2",
+          "type": "photo",
+          "zone": "현관 및 도어락",
+          "title": "입주청소 마감 및 출입문 시건 검수 촬영",
+          "url": "/src/assets/images/insp_supervision_repair_1796124807444.jpg",
+          "mimeType": "image/jpeg",
+          "capturedAt": "2026-12-01T13:10:00+09:00",
+          "capturedBy": "staff1 (wuaera@gmail.com)",
+          "note": "관리자 승인 완료, 의뢰인(user1) 최종 리뷰 및 승인 대기 중입니다."
+        }
+      ],
+      "checklist": [
+        {
+          "id": "chk_lc1",
+          "zone": "업체 입회 및 마감 검수",
+          "itemLabel": "청소 품질 및 시건 확인",
+          "status": "ok",
+          "statusText": "검수 완료",
+          "inspectorNote": "창호 잠금 및 소등 완료"
+        }
+      ],
+      "serviceSpecificData": {
+        "vendorInfo": "송도홈케어 (2인)",
+        "attendanceTime": "09:55 ~ 13:20 (입회 완료)",
+        "finalLockCheck": "출입문 시건 및 전원 차단 완료"
+      },
+      "overallSummary": "웹앱관리자(manager1) 승인을 득하여 의뢰인(user1)께 공유된 보고서입니다. 의뢰인 계정(user1)에서 미리보기 리뷰 후 최종 승인하시면 즉시 PDF 다운로드가 활성화됩니다.",
+      "recommendedActions": "의뢰인(user1)으로 전환하여 최종 승인 버튼을 눌러 PDF 발급을 확인해 보세요.",
+      "status": "pending_client",
+      "submittedToManagerAt": "2026-12-01T13:30:00+09:00",
+      "managerReview": {
+        "actorUsername": "manager1",
+        "actorName": "박총괄 관리자 (manager1)",
+        "actorGmail": "uofficekr@gmail.com",
+        "decision": "approved",
+        "comment": "웹앱관리자 리뷰 승인 완료. 의뢰인 최종 검토 요청합니다.",
+        "timestamp": "2026-12-01T13:45:00+09:00"
+      },
+      "history": [
+        {
+          "actorUsername": "staff1",
+          "actorName": "김현장 인스펙터 (staff1)",
+          "actorGmail": "wuaera@gmail.com",
+          "decision": "submitted",
+          "comment": "현장 감독 보고서 제출",
+          "timestamp": "2026-12-01T13:30:00+09:00"
+        },
+        {
+          "actorUsername": "manager1",
+          "actorName": "박총괄 관리자 (manager1)",
+          "actorGmail": "uofficekr@gmail.com",
+          "decision": "approved",
+          "comment": "관리자 승인 및 의뢰인 공유",
+          "timestamp": "2026-12-01T13:45:00+09:00"
+        }
+      ],
+      "updatedAt": "2026-12-01T13:45:00+09:00"
+    },
+    {
+      "id": "rpt_live_revision_requested",
+      "reportCode": "OHS-20261201-REV03",
+      "serviceId": "general",
+      "serviceTitle": "01 · 일반 상태 점검 (보완 요청 테스트)",
+      "isExample": false,
+      "propertyAddress": "경기 성남시 분당구 판교역로 230, 판교○○오피스텔",
+      "propertyType": "오피스텔",
+      "unitNumber": "103동 905호",
+      "scheduledDate": "2026-12-01 11:30",
+      "visitedAt": "2026-12-01T11:35:00+09:00",
+      "clientUsername": "user1",
+      "clientName": "이소유 의뢰인 (user1)",
+      "clientGmail": "a4uprint@gmail.com",
+      "inspectorUsername": "staff1",
+      "inspectorName": "김현장 인스펙터 (staff1)",
+      "inspectorGmail": "wuaera@gmail.com",
+      "managerUsername": "manager1",
+      "managerName": "박총괄 관리자 (manager1)",
+      "managerGmail": "uofficekr@gmail.com",
+      "linkedMeetEventId": "meet_01",
+      "linkedMeetSummary": "2026-12-01 일반 상태 점검 사전 화상 상담",
+      "linkedMeetUri": "https://meet.google.com/ohs-gen1-2026",
+      "thirdPartyContacts": [
+        {
+          "id": "tpc_rev_1",
+          "partyType": "관리사무소",
+          "contactName": "정주임",
+          "contactPhone": "031-702-9900",
+          "contactMethod": "전화",
+          "contactedAt": "2026-12-01T09:50:00+09:00",
+          "contactResult": "통화완료",
+          "appointmentConfirmed": true,
+          "appointmentDateTime": "2026-12-01 11:30",
+          "meetingLocation": "판교○○오피스텔 103동 1층 로비 데스크 앞",
+          "accessInstructions": "임시 출입카드 수령",
+          "memo": "세입자 퇴실 후 공실 전환 확인"
+        }
+      ],
+      "mediaRecords": [
+        {
+          "id": "med_rev_1",
+          "type": "photo",
+          "zone": "주방 · 싱크대 하부",
+          "title": "주방 하부 배관 1차 촬영",
+          "url": "/src/assets/images/insp_general_kitchen_1796124806610.jpg",
+          "mimeType": "image/jpeg",
+          "capturedAt": "2026-12-01T11:50:00+09:00",
+          "capturedBy": "staff1 (wuaera@gmail.com)",
+          "note": "배수 트랩 하단 미세 얼룩 확인됨."
+        }
+      ],
+      "checklist": [
+        {
+          "id": "chk_rev_1",
+          "zone": "현관 및 출입문",
+          "itemLabel": "디지털 도어락·출입문 상태",
+          "status": "ok",
+          "statusText": "특이사항 없음",
+          "inspectorNote": "도어락 정상 작동"
+        },
+        {
+          "id": "chk_rev_2",
+          "zone": "주방 · 싱크대",
+          "itemLabel": "하부 배수관 누수 및 실리콘 상태",
+          "status": "attention",
+          "statusText": "확인 필요",
+          "inspectorNote": "추가 근접 사진 및 습기 원인 보완 기록 예정"
+        }
+      ],
+      "serviceSpecificData": {
+        "indoorTempHumidity": "20.8°C / 51%",
+        "doorlockBattery": "정상 (75%)",
+        "smartGlassesClipId": "SG_20261201_REV905.mp4"
+      },
+      "overallSummary": "판교 ○○오피스텔 103동 905호 일반 상태 점검 1차 보고서입니다. 주방 싱크대 하부 습기 흔적이 관찰되었습니다.",
+      "recommendedActions": "배수 트랩 연결부 재점검 권장",
+      "revisionResponse": "",
+      "status": "revision_requested",
+      "submittedToManagerAt": "2026-12-01T12:10:00+09:00",
+      "managerReview": {
+        "actorUsername": "manager1",
+        "actorName": "박총괄 관리자 (manager1)",
+        "actorGmail": "uofficekr@gmail.com",
+        "decision": "revision_requested",
+        "comment": "주방 싱크대 하부 배관 근접 사진 또는 영상 기록을 보완하고, 습기 발생 원인(결로 vs 누수)과 후속 조치 권고 문구를 구체적으로 수정해 재제출해 주세요.",
+        "timestamp": "2026-12-01T12:30:00+09:00"
+      },
+      "history": [
+        {
+          "actorUsername": "staff1",
+          "actorName": "김현장 인스펙터 (staff1)",
+          "actorGmail": "wuaera@gmail.com",
+          "decision": "submitted",
+          "comment": "1차 일반 상태 점검 보고서 제출",
+          "timestamp": "2026-12-01T12:10:00+09:00"
+        },
+        {
+          "actorUsername": "manager1",
+          "actorName": "박총괄 관리자 (manager1)",
+          "actorGmail": "uofficekr@gmail.com",
+          "decision": "revision_requested",
+          "comment": "주방 싱크대 하부 배관 근접 사진 또는 영상 기록을 보완하고, 습기 발생 원인(결로 vs 누수)과 후속 조치 권고 문구를 구체적으로 수정해 재제출해 주세요.",
+          "timestamp": "2026-12-01T12:30:00+09:00"
+        }
+      ],
+      "updatedAt": "2026-12-01T12:30:00+09:00"
+    }
+  ],
+  "trafficEvents": [
+    {
+      "id": "evt_1796128211833_f406",
+      "uid": "local_staff1",
+      "actorEmail": "wuaera@gmail.com",
+      "eventName": "ai_stream_complete",
+      "appSource": "inspector_portal",
+      "sessionId": "server_session",
+      "path": "/api/v1/ai/stream",
+      "metadataSummary": "Gemini SSE (gemini-4-hydrogen) 스트리밍 완료",
+      "createdAt": "2026-12-01T12:30:11.833Z"
+    },
+    {
+      "id": "evt_1796128178083_f459",
+      "uid": "local_staff1",
+      "actorEmail": "wuaera@gmail.com",
+      "eventName": "page_view",
+      "appSource": "ohseyokr_web",
+      "sessionId": "sess_local_staff1",
+      "path": "/integration-check",
+      "metadataSummary": "E2E API integration verification",
+      "createdAt": "2026-12-01T12:29:38.083Z"
+    },
+    {
+      "id": "evt_1796128178070_f541",
+      "uid": "local_staff1",
+      "actorEmail": "wuaera@gmail.com",
+      "eventName": "login_portal",
+      "appSource": "inspector_portal",
+      "sessionId": "server_session",
+      "path": "/api/auth/login",
+      "metadataSummary": "staff1 포털 계정 로그인",
+      "createdAt": "2026-12-01T12:29:38.070Z"
+    },
+    {
+      "id": "evt_seed_1",
+      "uid": "local_user1",
+      "actorEmail": "a4uprint@gmail.com",
+      "eventName": "page_view",
+      "appSource": "ohseyokr_web",
+      "sessionId": "sess_seed_web01",
+      "path": "/services/general-inspection",
+      "metadataSummary": "www.ohseyokr.com 일반 상태 점검 서비스 페이지 방문 및 상담 예약 진입",
+      "createdAt": "2026-12-01T09:15:00+09:00"
+    },
+    {
+      "id": "evt_seed_2",
+      "uid": "local_staff1",
+      "actorEmail": "wuaera@gmail.com",
+      "eventName": "login_google_oauth",
+      "appSource": "flutter_android16",
+      "sessionId": "sess_seed_and16",
+      "path": "/mobile/field-workspace",
+      "reportId": "rpt_live_revision_requested",
+      "metadataSummary": "Android 16 Flutter 앱에서 Firebase Auth 세션 동기화 완료",
+      "createdAt": "2026-12-01T11:28:00+09:00"
+    },
+    {
+      "id": "evt_seed_3",
+      "uid": "local_manager1",
+      "actorEmail": "uofficekr@gmail.com",
+      "eventName": "report_revision_requested",
+      "appSource": "inspector_portal",
+      "sessionId": "sess_seed_mgr01",
+      "path": "/reports/OHS-20261201-REV03",
+      "reportId": "rpt_live_revision_requested",
+      "metadataSummary": "웹앱관리자가 주방 하부 배관 근접 사진 보완을 요청함",
+      "createdAt": "2026-12-01T12:30:00+09:00"
+    },
+    {
+      "id": "evt_seed_4",
+      "uid": "local_user1",
+      "actorEmail": "a4uprint@gmail.com",
+      "eventName": "meet_consultation_ready",
+      "appSource": "ohseyokr_web",
+      "sessionId": "sess_seed_web02",
+      "path": "/meet/MEET-20261125-01",
+      "reportId": "rpt_ex_general",
+      "metadataSummary": "의뢰인 Google Meet 화상 상담 링크 및 보고서 상태 동기화 확인",
+      "createdAt": "2026-12-01T13:05:00+09:00"
+    }
+  ]
+}

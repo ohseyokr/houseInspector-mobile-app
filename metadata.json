@@ -1,0 +1,6 @@
+{
+  "name": "Ohseyokr 하우스인스펙터 현장·보고서 승인 시스템",
+  "description": "오세요KR 하우스인스펙터 Android 16 모바일 현장 점검(Gmail/Google Meet 연동·방문 전 3자 연락·사진/영상 기록·6개 서비스 보고서) 및 웹앱 관리자·의뢰인 2단계 리뷰·승인·PDF 다운로드 시스템",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
